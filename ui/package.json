@@ -1,0 +1,11 @@
+{
+  "name": "scrape-test-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "React Ink terminal UIs for scrape-test",
+  "dependencies": {
+    "ink": "^6.3.1",
+    "react": "^19.2.0"
+  }
+}

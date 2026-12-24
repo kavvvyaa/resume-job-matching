@@ -1,0 +1,46 @@
+Mail Sent Log
+=============
+Sent At:      2026-12-24 23:33:44
+From:         kavyachawande@gmail.com
+To:           arpitamall587@gmail.com
+Company:      Moss, Duncan and Allen
+Role:         Python Programmer (Entry-Level)
+Location:     Port Sara, AE
+Match Score:  85%
+Skills:       Python | Software Development | Problem Solving
+
+Reason
+------
+  This entry-level Python programmer position aligns well with Kavya's Python background and
+  practical project experience demonstrated through her Refund Checker tool and computer
+  science coursework.
+
+Email
+-----
+Subject: Application for Python Programmer (Entry-Level)
+
+Body:
+  Dear Hiring Manager,
+
+  I am writing to express my strong interest in the Python Programmer (Entry-Level) position
+  at Moss, Duncan and Allen. As a third-year Computer Science student specializing in
+  Artificial Intelligence and Machine Learning at Shri Shankaracharya Professional University,
+  I have built a solid foundation in software development and Python programming.
+
+  Throughout my academic journey and personal projects, I have honed my ability to write
+  clean, efficient code and solve practical problems. Notably, I developed the Refund Checker
+  tool using Python to evaluate refund requests against predefined policies, showcasing my
+  capability to translate logical requirements into functional software applications.
+  Additionally, my coursework and hands-on experimentation with languages like C, C++, and
+  Python have equipped me with the adaptability required to thrive in a fast-paced development
+  environment.
+
+  I am eager to bring my enthusiasm for coding, collaborative mindset gained from hackathons,
+  and foundational technical skills to your team at Moss, Duncan and Allen. I would welcome
+  the opportunity to discuss how my background aligns with your current projects.
+
+  Thank you for considering my application. I look forward to the possibility of an interview.
+
+  Sincerely,
+  Kavya Chawande
+  kavyachawande@gmail.com

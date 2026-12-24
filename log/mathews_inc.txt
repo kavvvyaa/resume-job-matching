@@ -1,0 +1,45 @@
+Mail Sent Log
+=============
+Sent At:      2026-12-24 23:33:48
+From:         kavyachawande@gmail.com
+To:           kavyachawande10@gmail.com
+Company:      Mathews Inc
+Role:         Python Programmer (Entry-Level)
+Location:     Robertborough, AP
+Match Score:  82%
+Skills:       Python | Software Development | Git
+
+Reason
+------
+  The entry-level Python role matches Kavya's programming skills and her practical development
+  experience highlighted in the Refund Checker tool and version control practices.
+
+Email
+-----
+Subject: Application for Python Programmer (Entry-Level) Role
+
+Body:
+  Dear Hiring Manager,
+
+  I am thrilled to submit my application for the Python Programmer (Entry-Level) position at
+  Mathews Inc. As an aspiring software developer currently pursuing a B.Tech in Computer
+  Science Engineering with a focus on AI and ML, I am deeply passionate about building
+  practical software solutions.
+
+  My technical skill set includes strong proficiency in Python, alongside experience with
+  tools like Git and GitHub for version control and collaborative coding. One of my key
+  projects, the Refund Checker Python Tool, demonstrates my ability to independently design,
+  implement, and test applications that process rule-based decisions. Furthermore,
+  participating in events like the Prayatna 3.0 Hackathon has strengthened my teamwork and
+  rapid problem-solving abilities in group settings.
+
+  I am excited about the prospect of starting my professional career with Mathews Inc., where
+  I can contribute meaningfully to your development initiatives while continuing to grow under
+  experienced mentors.
+
+  Thank you for your time and consideration of my application. I hope to speak with you soon
+  regarding an interview.
+
+  Sincerely,
+  Kavya Chawande
+  kavyachawande@gmail.com
