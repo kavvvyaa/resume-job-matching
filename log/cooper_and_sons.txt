@@ -1,7 +1,7 @@
 Mail Sent Log
 =============
-Sent At:      2026-12-24 23:33:52
-From:         kavyachawande@gmail.com
+Sent At:      2026-12-27 01:34:47
+From:         Kavya Chawande
 To:           kavyachawande@sspubhilai.com
 Company:      Cooper and Sons
 Role:         Python Programmer (Entry-Level)
@@ -17,6 +17,7 @@ Reason
 Email
 -----
 Subject: Python Programmer Application - Kavya Chawande
+Attachment: Kavya-Chawande-Resume.pdf (application/pdf)
 
 Body:
   Dear Hiring Manager,
@@ -41,4 +42,7 @@ Body:
 
   Sincerely,
   Kavya Chawande
-  kavyachawande@gmail.com
+
+  Email: kavyachawande@gmail.com
+  LinkedIn: linkedin.com/in/kavya-chawande-8b6ba1342
+  GitHub: github.com/kavvvyaa

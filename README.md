@@ -150,6 +150,23 @@ If any emails are still unsent, the 3/4 stage shows a `y/n` prompt:
 
 Logs are keyed by company. Existing logs are not duplicated or overwritten unless a pending send actually writes the log.
 
+### Email content
+
+Every application email is built with:
+
+- `From: Kavya Chawande` (the display name, not the full email id).
+- A contact block appended to the email body:
+
+```text
+Email: kavyachawande@gmail.com
+LinkedIn: linkedin.com/in/kavya-chawande-8b6ba1342
+GitHub: github.com/kavvvyaa
+```
+
+- The resume `Kavya-Chawande-Resume.pdf` attached as an `application/pdf` attachment.
+
+Sent emails and the per-company logs record the same From name and the attachment.
+
 ### Dry run
 
 With `--dry-run`:

@@ -147,8 +147,7 @@ def build_prompt(resume_text: str, jobs: list) -> str:
         "then an opening paragraph naming the role and company, then 1-2 body paragraphs "
         "connecting her specific skills and resume projects to the role, then a closing "
         "paragraph thanking the hiring manager and expressing interest in an interview, "
-        "and end with the sign-off 'Sincerely,' followed by 'Kavya Chawande' and "
-        "'kavyachawande@gmail.com' on separate lines. No markdown and no placeholders). "
+        "and end with the sign-off 'Sincerely,' followed by 'Kavya Chawande' on the next line. No markdown and no placeholders). "
         "Scores must be realistic and differentiated between the three jobs."
     )
 

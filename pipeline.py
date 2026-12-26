@@ -26,6 +26,10 @@ ENV_FILE = BASE_DIR / ".env"
 DATA_DIR = BASE_DIR / "data"
 LOG_DIR = BASE_DIR / "log"
 RESUME_PDF = BASE_DIR / "Kavya-Chawande-Resume.pdf"
+SENDER_NAME = "Kavya Chawande"
+SENDER_EMAIL = "kavyachawande@gmail.com"
+SENDER_LINKEDIN = "linkedin.com/in/kavya-chawande-8b6ba1342"
+SENDER_GITHUB = "github.com/kavvvyaa"
 SCRAPE_SCRIPT = BASE_DIR / "scrape.py"
 UI_SCRIPT = BASE_DIR / "ui" / "pipeline_ui.js"
 UI_MODULES = BASE_DIR / "ui" / "node_modules"
@@ -35,14 +39,39 @@ SMTP_PORT = 587
 STAGE_GAP_MS_DEFAULT = 2000
 
 
+def sender_contact_block() -> str:
+    """Contact lines for the sender, appended to every application email body."""
+    return "\n".join(
+        [
+            f"Email: {SENDER_EMAIL}",
+            f"LinkedIn: {SENDER_LINKEDIN}",
+            f"GitHub: {SENDER_GITHUB}",
+        ]
+    )
+
+
+def with_sender_contact(body: str) -> str:
+    """Append the sender's contact details to the email body (idempotent)."""
+    cleaned_lines = [ln for ln in body.split("\n") if ln.strip() != SENDER_EMAIL]
+    cleaned = "\n".join(cleaned_lines).strip("\n")
+    block = sender_contact_block()
+    if block in cleaned:
+        return cleaned
+    if not cleaned.strip():
+        return block
+    return f"{cleaned}\n\n{block}"
+
+
 def parse_draft(raw: str, fallback_title: str = "") -> tuple:
     """Split the CSV 'Subject: ... | Body: ...' value into subject and body."""
     text = str(raw or "").strip()
     match = re.match(r"^Subject:\s*(.*?)\s*\|\s*Body:\s*([\s\S]*)$", text, re.IGNORECASE)
     if match:
-        return match.group(1).strip(), match.group(2).strip()
-    subject = f"Application for {fallback_title} - Kavya Chawande" if fallback_title else "Job Application - Kavya Chawande"
-    return subject, text
+        subject, body = match.group(1).strip(), match.group(2).strip()
+    else:
+        subject = f"Application for {fallback_title} - Kavya Chawande" if fallback_title else "Job Application - Kavya Chawande"
+        body = text
+    return subject, with_sender_contact(body)
 
 
 def company_filename(company: str) -> str:
@@ -50,6 +79,18 @@ def company_filename(company: str) -> str:
     slug = re.sub(r"[^a-z0-9]+", "_", str(company or "").lower()).strip("_")
     slug = slug[:80].strip("_") or "unknown_company"
     return f"{slug}.txt"
+
+
+def attach_resume(message: EmailMessage) -> None:
+    """Attach the resume PDF to the outgoing email."""
+    if not RESUME_PDF.is_file():
+        raise RuntimeError(f"resume PDF not found: {RESUME_PDF}")
+    message.add_attachment(
+        RESUME_PDF.read_bytes(),
+        maintype="application",
+        subtype="pdf",
+        filename=RESUME_PDF.name,
+    )
 
 
 def build_email(row: dict, sender: str) -> EmailMessage:
@@ -60,11 +101,12 @@ def build_email(row: dict, sender: str) -> EmailMessage:
         raise RuntimeError("draft email body is empty")
 
     message = EmailMessage()
-    message["From"] = sender
+    message["From"] = SENDER_NAME
     message["To"] = recipient
     message["Subject"] = subject
     message["Date"] = formatdate(localtime=True)
     message.set_content(body)
+    attach_resume(message)
     return message
 
 
@@ -105,7 +147,7 @@ def render_log(row: dict, sender: str, sent_at: str) -> str:
         "Mail Sent Log",
         "=============",
         f"Sent At:      {sent_at}",
-        f"From:         {sender}",
+        f"From:         {SENDER_NAME}",
         f"To:           {recipient}",
         f"Company:      {row.get('Company', '')}",
         f"Role:         {row.get('Job Title', '')}",
@@ -120,6 +162,7 @@ def render_log(row: dict, sender: str, sent_at: str) -> str:
         "Email",
         "-----",
         f"Subject: {subject}",
+        f"Attachment: {RESUME_PDF.name} (application/pdf)",
         "",
         "Body:",
         *[f"  {line}" if line else "" for line in body_lines],
@@ -160,7 +203,9 @@ def print_dry_run(row: dict, sender: str) -> None:
     print(f"  Match Score:    {row.get('Match Score (%)', '')}%")
     print(f"  Matched Skills: {row.get('Matched Skills', '')}")
     print(f"  To:             {row.get('Contact Details', '')}")
-    print(f"  From:           {sender or '(GMAIL_USER not set)'}")
+    print(f"  From:           {SENDER_NAME}")
+    if RESUME_PDF.is_file():
+        print(f"  Attachment:    {RESUME_PDF.name} (application/pdf)")
     print(f"  Subject:        {subject}")
 
 

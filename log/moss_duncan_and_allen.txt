@@ -1,7 +1,7 @@
 Mail Sent Log
 =============
-Sent At:      2026-12-24 23:33:44
-From:         kavyachawande@gmail.com
+Sent At:      2026-12-27 01:34:36
+From:         Kavya Chawande
 To:           arpitamall587@gmail.com
 Company:      Moss, Duncan and Allen
 Role:         Python Programmer (Entry-Level)
@@ -18,6 +18,7 @@ Reason
 Email
 -----
 Subject: Application for Python Programmer (Entry-Level)
+Attachment: Kavya-Chawande-Resume.pdf (application/pdf)
 
 Body:
   Dear Hiring Manager,
@@ -29,10 +30,10 @@ Body:
 
   Throughout my academic journey and personal projects, I have honed my ability to write
   clean, efficient code and solve practical problems. Notably, I developed the Refund Checker
-  tool using Python to evaluate refund requests against predefined policies, showcasing my
-  capability to translate logical requirements into functional software applications.
-  Additionally, my coursework and hands-on experimentation with languages like C, C++, and
-  Python have equipped me with the adaptability required to thrive in a fast-paced development
+  tool using Python to evaluate refund requests against predefined policies, demonstrating my
+  ability to translate logical requirements into functional software applications.
+  Additionally, my coursework and hands-on experimentation with languages such as C, C++, and
+  Python have equipped me with the adaptability needed to thrive in a fast-paced development
   environment.
 
   I am eager to bring my enthusiasm for coding, collaborative mindset gained from hackathons,
@@ -43,4 +44,7 @@ Body:
 
   Sincerely,
   Kavya Chawande
-  kavyachawande@gmail.com
+
+  Email: kavyachawande@gmail.com
+  LinkedIn: linkedin.com/in/kavya-chawande-8b6ba1342
+  GitHub: github.com/kavvvyaa

@@ -1,7 +1,7 @@
 Mail Sent Log
 =============
-Sent At:      2026-12-24 23:33:48
-From:         kavyachawande@gmail.com
+Sent At:      2026-12-27 01:34:41
+From:         Kavya Chawande
 To:           kavyachawande10@gmail.com
 Company:      Mathews Inc
 Role:         Python Programmer (Entry-Level)
@@ -17,29 +17,33 @@ Reason
 Email
 -----
 Subject: Application for Python Programmer (Entry-Level) Role
+Attachment: Kavya-Chawande-Resume.pdf (application/pdf)
 
 Body:
   Dear Hiring Manager,
 
-  I am thrilled to submit my application for the Python Programmer (Entry-Level) position at
+  I am writing to submit my application for the Python Programmer (Entry-Level) position at
   Mathews Inc. As an aspiring software developer currently pursuing a B.Tech in Computer
   Science Engineering with a focus on AI and ML, I am deeply passionate about building
   practical software solutions.
 
-  My technical skill set includes strong proficiency in Python, alongside experience with
-  tools like Git and GitHub for version control and collaborative coding. One of my key
+  My technical skill set includes strong proficiency in Python, along with experience using
+  tools such as Git and GitHub for version control and collaborative coding. One of my key
   projects, the Refund Checker Python Tool, demonstrates my ability to independently design,
   implement, and test applications that process rule-based decisions. Furthermore,
-  participating in events like the Prayatna 3.0 Hackathon has strengthened my teamwork and
+  participation in events such as the Prayatna 3.0 Hackathon has strengthened my teamwork and
   rapid problem-solving abilities in group settings.
 
   I am excited about the prospect of starting my professional career with Mathews Inc., where
   I can contribute meaningfully to your development initiatives while continuing to grow under
   experienced mentors.
 
-  Thank you for your time and consideration of my application. I hope to speak with you soon
-  regarding an interview.
+  Thank you for your time and consideration. I hope to speak with you soon regarding an
+  interview.
 
   Sincerely,
   Kavya Chawande
-  kavyachawande@gmail.com
+
+  Email: kavyachawande@gmail.com
+  LinkedIn: linkedin.com/in/kavya-chawande-8b6ba1342
+  GitHub: github.com/kavvvyaa
